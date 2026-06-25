@@ -1,6 +1,6 @@
-#define BLYNK_TEMPLATE_ID "TMPL3llHDURkr"
-#define BLYNK_TEMPLATE_NAME "Smart Home Automation System"
-#define BLYNK_AUTH_TOKEN "cQG6NfqiXka_BSI2dOEGbOXw5uQz_GnA"
+#define BLYNK_TEMPLATE_ID "YOUR_TEMPLATE_ID" //Here details of BLYNK CONSOLE Platform
+#define BLYNK_TEMPLATE_NAME "YOUR_TEMPLATE_NAME"
+#define BLYNK_AUTH_TOKEN "YOUR_AUTH_TOKEN"
 
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
